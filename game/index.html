@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gullmere Dusk — one evening of fishing</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #14101e;
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+    overflow: hidden;
+  }
+  body.shot p { display: none; }
+  body.shot #wrap { width: 100vw; }
+  body.shot canvas { border-radius: 0; box-shadow: none; }
+  #wrap { width: min(100vw, calc(100vh * 16 / 9)); }
+  canvas {
+    display: block; width: 100%; height: auto;
+    border-radius: 10px;
+    box-shadow: 0 18px 60px rgba(0,0,0,0.6);
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  p {
+    color: #c9b896; text-align: center; margin: 10px 0 0;
+    font-size: 15px; letter-spacing: 0.02em;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="lake" width="1280" height="720"></canvas>
+  <p>Hold to charge a cast · 1/2/3 choose a spot · W/S work the lure · Tab opens the tackle shop · H for help</p>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
